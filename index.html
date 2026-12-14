@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drag and drop</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: space-between;
+      }
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        border: 1px solid black;
+        height: 500px;
+        width: 250px;
+      }
+      .box {
+        border: 1px solid black;
+        height: 48px;
+        width: 48px;
+      }
+      .box:hover {
+        cursor: pointer;
+      }
+      .red {
+        background-color: rgb(127, 7, 7);
+      }
+      .blue {
+        background-color: rgb(13, 26, 169);
+      }
+      .green {
+        background-color: rgb(12, 119, 35);
+      }
+      .yellow {
+        background-color: rgb(220, 216, 22);
+      }
+      .magenta {
+        background-color: rgb(108, 22, 220);
+      }
+    </style>
+  </head>
+  <body>
+    <div data-container="1" class="container">
+      <div class="box red" draggable="true"></div>
+      <div class="box blue" draggable="true"></div>
+      <div class="box green" draggable="true"></div>
+      <div class="box yellow" draggable="true"></div>
+      <div class="box magenta" draggable="true"></div>
+    </div>
+    <div data-container="2" class="container"></div>
+    <div data-container="3" class="container"></div>
+    <div data-container="4" class="container"></div>
+  </body>
+
+  <script src="app.js"></script>
+</html>
